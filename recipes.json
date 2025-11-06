@@ -1,0 +1,115 @@
+[
+  {
+    "id": 1,
+    "name": "Grilled Chicken Salad",
+    "ingredients": [
+      "chicken",
+      "lettuce",
+      "tomato",
+      "olive oil"
+    ],
+    "kcal": 450,
+    "steps": [
+      "grill chicken",
+      "toss with salad"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Oatmeal with Fruit",
+    "ingredients": [
+      "oats",
+      "milk",
+      "banana",
+      "honey"
+    ],
+    "kcal": 350,
+    "steps": [
+      "cook oats",
+      "add fruit"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Rice and Dal",
+    "ingredients": [
+      "rice",
+      "dal",
+      "turmeric",
+      "salt"
+    ],
+    "kcal": 600,
+    "steps": [
+      "cook rice",
+      "cook dal"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Paneer Stir-Fry",
+    "ingredients": [
+      "paneer",
+      "capsicum",
+      "soy sauce",
+      "onion"
+    ],
+    "kcal": 520,
+    "steps": [
+      "stir fry paneer and veg"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Egg Bhurji",
+    "ingredients": [
+      "egg",
+      "onion",
+      "tomato",
+      "spices"
+    ],
+    "kcal": 300,
+    "steps": [
+      "scramble eggs with spices"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Veg Sandwich",
+    "ingredients": [
+      "bread",
+      "lettuce",
+      "tomato",
+      "cheese"
+    ],
+    "kcal": 320,
+    "steps": [
+      "assemble sandwich"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Protein Smoothie",
+    "ingredients": [
+      "milk",
+      "banana",
+      "protein powder"
+    ],
+    "kcal": 280,
+    "steps": [
+      "blend all"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Fish Curry",
+    "ingredients": [
+      "fish",
+      "coconut milk",
+      "spices"
+    ],
+    "kcal": 650,
+    "steps": [
+      "cook fish in gravy"
+    ]
+  }
+]
